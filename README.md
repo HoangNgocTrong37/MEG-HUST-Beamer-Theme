@@ -10,6 +10,7 @@ Bộ giao diện LaTeX Beamer dành cho báo cáo của **Mechatronics Engineeri
 ## 📌 Tài Nguyên Gốc & Bản Trình Chiếu Mẫu
 
 - Xem sổ tay và các mẫu trình chiếu tại [Hệ thống nhận diện thương hiệu HUST](https://hust.edu.vn/vi/he-thong-nhan-dien-thuong-hieu/).
+- Thư mục [references/](references/) chứa sổ tay nhận diện HUST, bốn mẫu PowerPoint đỏ và xanh ở khổ 16:9 và 4:3, cùng bài PowerPoint tham chiếu của MEG.
 - **Bản xem trước sản phẩm (PDF Previews)**:
   - [Báo cáo 16:9](bao_cao.pdf) là bản xem trước của [mẫu điền nội dung](bao_cao_16x9.tex).
   - [Bài mẫu xanh 16:9](test_deck.pdf) minh họa các tính năng của theme bằng tiếng Việt.
@@ -47,6 +48,7 @@ HUST-Beamer-Theme/
 ├── beamerouterthemeHUST.sty   # Subtheme khung ngoài (headline, frametitle, footer, dark frames)
 ├── hust-setup.tex             # Cấu hình mở rộng học thuật: bảng biểu, gói toán, mã code, danh sách
 ├── assets/                    # Thư mục tài nguyên đồ họa tối ưu (lossless RGB PNG cho ảnh nền)
+├── references/                # Sổ tay nhận diện và các tệp PowerPoint tham chiếu
 ├── .latexmkrc                 # Cấu hình biên dịch tự động LuaLaTeX + Biber (latexmk)
 ├── bao_cao_16x9.tex           # Mẫu điền nội dung với bìa MoCAR
 ├── bao_cao.pdf                # Bản xem trước của mẫu điền nội dung
