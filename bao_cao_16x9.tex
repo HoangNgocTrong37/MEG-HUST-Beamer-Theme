@@ -1,0 +1,106 @@
+% !TeX program = lualatex
+% !BIB program = biber
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme[
+  color=blue,
+  font=lato,
+  titlefont=avantgarde,
+  footerlogo=mark,
+  lablogo=meg-lab.png,
+  labname={Mechatronics\\Engineering Group},
+  coverunit={MOTION CONTROL AND APPLIED ROBOTICS (MoCAR)\\%
+    PTN-NC ĐIỀU KHIỂN CHUYỂN ĐỘNG VÀ ROBOT ỨNG DỤNG},
+  coverlabname={Mechatronics Engineering Group},
+  bar=thin,
+  titlepage=cover,
+  sectionpage=none,
+  numbering=fraction,
+  progressbar=on,
+  dateaddress=on,
+  address={Hà Nội},
+  headerright=off,
+  framebg=on,
+  footermeta=on
+]{HUST}
+\input{hust-setup}
+
+% Nếu dùng \cite, bỏ dấu % ở hai dòng sau và chạy Biber khi biên dịch.
+% \usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+% \addbibresource{refs.bib}
+
+% Thông tin trang bìa. Giá trị trong [] là bản rút gọn cho chân trang.
+\title[Tiêu đề ngắn]{Tiêu đề báo cáo}
+\subtitle{Tên hội nghị hoặc hội thảo}
+\author{Họ và tên người trình bày}
+\institute{Đại học Bách khoa Hà Nội}
+\date{\today}
+
+\begin{document}
+
+% Hai slide chào mừng HUST trước trang bìa báo cáo.
+\begin{hustwelcomeframe}
+\end{hustwelcomeframe}
+
+% Đổi dòng chữ dưới logo thành tên sự kiện nếu cần.
+\begin{hustwelcomeframe}[bg=background, footer={DEMO SHOWCASE}]
+\end{hustwelcomeframe}
+
+\hustsetup{slogantext={}}
+\begin{frame}[plain,noframenumbering]
+  \colorlet{hustcover}{hustcrimson}
+  \colorlet{hustaccent}{hustnavy}
+  \setbeamerfont{title}{size=\LARGE}
+  \titlepage
+\end{frame}
+
+\begin{frame}[noprogressbar]{Nội dung trình bày}
+  \tableofcontents[hideallsubsections]
+\end{frame}
+
+\section{Bối cảnh và mục tiêu}
+\begin{frame}{Bối cảnh và mục tiêu}
+  \begin{itemize}
+    \item \textit{Bối cảnh và vấn đề cần giải quyết.}
+    \item \textit{Mục tiêu chính của nghiên cứu.}
+  \end{itemize}
+\end{frame}
+
+\section{Phương pháp}
+\begin{frame}{Phương pháp}
+  \begin{itemize}
+    \item \textit{Mô hình hoặc quy trình thực hiện.}
+    \item \textit{Dữ liệu, điều kiện thử nghiệm hoặc tiêu chí đánh giá.}
+  \end{itemize}
+\end{frame}
+
+\section{Kết quả}
+\begin{frame}{Kết quả}
+  % Ví dụ chèn hình: \includegraphics[width=0.75\linewidth]{hinh_ket_qua.pdf}
+  \begin{itemize}
+    \item \textit{Kết quả chính hoặc hình, bảng minh họa.}
+    \item \textit{Nhận xét rút ra từ kết quả.}
+  \end{itemize}
+\end{frame}
+
+\section{Kết luận}
+\begin{frame}{Kết luận}
+  \begin{itemize}
+    \item \textit{Kết luận chính.}
+    \item \textit{Hạn chế hoặc hướng nghiên cứu tiếp theo.}
+  \end{itemize}
+\end{frame}
+
+% Khi đã bật biblatex và có trích dẫn, có thể dùng khung sau.
+% \begin{hustreferencesframe}
+% \end{hustreferencesframe}
+
+\begin{hustdarkframe}
+  \centering
+  \vspace*{0.2\paperheight}
+  {\Huge\bfseries\color{white} CẢM ƠN ĐÃ LẮNG NGHE!\par}
+  \vspace{1.5em}
+  {\large\color{white!85} Q \& A\par}
+\end{hustdarkframe}
+
+\end{document}
